@@ -33,8 +33,10 @@ Lo que la Abuela le da de comer a Ajolote (y a Xolo, en su platito hondo en el s
 - **Pozole** — caliente y con su chile; con esto convenció Ajolote a Xolo de irse a vivir con ellos (Ep. 1).
 - **Atole de limón** — dulce y calientito, en taza; la recompensa "por andar de caritativos" (Ep. 3).
 - **Sopa de fideo** — la cena de cualquier día; la casa huele a ella al volver de un caso (Ep. 5).
+- **Tamales de frijol** — con epazote en el relleno, receta de la mamá de la Abuela; los prepara para la comida familiar del domingo (Ep. 6).
+- **Gelatina de fresa** — con fresas de verdad picaditas, el "otro secreto" de la Abuela (Ep. 6).
 - **Tostadas** — con frijoles, lechuga, crema y lo que haya; Ajolote las muerde de la orilla para que no se le rompan.
-- **Quesadillas** — de queso, de flor de calabaza o de papa, hechas en el comal.
+- **Quesadillas** — de queso, de flor de calabaza o de papa, hechas en el comal; la Abuela las envuelve para el camino (flor de calabaza, Ep. 7).
 - **Guayabas** — en fruta o en agua fresca; la Abuela las compra con Don Pepe (Ep. 4).
 - **Tunas** — peladas y frías; la Abuela las pela sin picarse ni una vez, y Ajolote no entiende cómo.
 - **Mangos** — en rebanadas o con chile y limón; también del puesto de Don Pepe.
