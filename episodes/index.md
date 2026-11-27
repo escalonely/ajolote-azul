@@ -14,14 +14,14 @@
 | 6 | [El Sabor Secreto de la Abuela](006-el-sabor-secreto-de-la-abuela.md) | Vecindad (cocina) | Comida mexicana (epazote, tamales, gelatina) / tradiciones familiares | Misterio cálido, sin antagonista | Narrador, Ajolote Azul, Xolo, Abuela, Don Pepe | No | 100% |
 | 7 | [El Misterio de la Chinampa Flotante](007-el-misterio-de-la-chinampa-flotante.md) | Xochimilco (embarcadero, canales, chinampa) / vecindad | Chinampas / ecología + el ajolote real (primera presentación) | Explicación natural | Narrador, Ajolote Azul, Xolo, Abuela, Fernanda, Don Chuy (nuevo) | Sí | 0% |
 | 8 | [El Caso del Castillo Desaparecido](008-el-caso-del-castillo-desaparecido.md) | Acapulco (playa de la bahía, La Quebrada) | El mar y la marea / los clavadistas de La Quebrada | Explicación natural | Narrador, Ajolote Azul, Xolo, Abuela, Don Nacho (nuevo, incidental), Memo (nuevo, incidental) | Sí (viaje) | 0% |
+| 9 | [El Caso de las Huellas en la Azotea](009-el-caso-de-las-huellas-en-la-azotea.md) | Vecindad (azotea, patio) | Arquitectura de vecindad (azotea, tinacos, tendederos) | Misterio doméstico ligero (sin antagonista) | Narrador, Ajolote Azul, Xolo, Abuela, Doña Chelo (con Michu, cameo) | No | 0% |
 
-## Episodios Planeados (9-12)
+## Episodios Planeados (10-12)
 
 Temporada 1 definida en 12 episodios. Orden pensado para repartir los episodios "especiales" (P7, P8, P10, P12) a lo largo de la temporada en vez de agruparlos, y para que Kevin (fricción leve) no aparezca en episodios seguidos.
 
 | # | Título tentativo | Lugar | Tema educativo | Tipo de misterio | Personajes | ¿Especial? |
 |---|---|---|---|---|---|---|
-| 9 | Las Huellas en la Azotea | Vecindad (azotea) | Arquitectura local | Misterio doméstico ligero | Doña Chelo, Abuela | No |
 | 10 | La Persecución en Chapultepec (pinata?) | Chapultepec | Geografía / fauna urbana | Antagonista leve + explicación natural | Fernanda, Kevin (acusa a Ajolote) | Sí |
 | 11 | ¿Quién se Está Robando el Agua del Jardín? | Vecindad / jardín comunitario | Agua en la CDMX | Explicación técnica | Don Pepe o plomero (nuevo), Abuela | No |
 | 12 | El Cofre del Templo Mayor | Museo / Templo Mayor | Los aztecas/mexicas | Malentendido institucional | Fernanda, Kevin, guía de museo (nuevo) | Sí |

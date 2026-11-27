@@ -9,7 +9,7 @@
 ## Lugares Recurrentes (Cotidianos)
 
 - **Las calles del barrio** — el mapa diario del mundo de Ajolote: fachadas de colores, cables aéreos, vendedores ambulantes, perros callejeros y vecinos que se meten en los asuntos de todos.
-- **La vecindad** — el edificio de patio compartido donde viven Ajolote, Xolo y la Abuela junto con varias otras familias, incluida Doña Chelo. Un patio central hace fácil que los vecinos vean (y comenten) la vida de los demás.
+- **La vecindad** — el edificio de patio compartido donde viven Ajolote, Xolo y la Abuela junto con varias otras familias, incluida Doña Chelo. Un patio central hace fácil que los vecinos vean (y comenten) la vida de los demás. Arriba tiene una **azotea** con tinacos, tendederos y un muro bajito; desde ahí se ve el mercado, la esquina de los cuetes y la ventana del cuarto de Ajolote (Ep. 9).
 - **El mercado** — el mercado techado a unas cuadras de distancia, sede del puesto de frutas y jugos de Don Pepe y de docenas de otros puestos fijos.
 - **El tianguis** — el mercado ambulante que se instala en una avenida cercana en días fijos de la semana; con vendedores y ritmo distintos a los del mercado fijo.
 - **La taquería de la esquina** — un lugar pequeño y siempre abierto que funciona como punto de encuentro neutral para personajes de todo el barrio.
@@ -43,6 +43,7 @@ Lo que la Abuela le da de comer a Ajolote (y a Xolo, en su platito hondo en el s
 - **Tunas** — peladas y frías; la Abuela las pela sin picarse ni una vez, y Ajolote no entiende cómo.
 - **Mangos** — en rebanadas o con chile y limón; también del puesto de Don Pepe.
 - **Nopales** — en ensalada o con huevo; Ajolote dice que son "hojas de cactus" y se los come todos.
+- **Camote en dulce** — con piloncillo y canela; la Abuela lo hace para el desayuno después de la noche en la azotea ("huele a las once de la noche", Ep. 9).
 - **Esquites** — en vaso, con limón, chile y queso; la Abuela los hace en casa y le quedan mejor que los de la esquina.
 
 ## Temas

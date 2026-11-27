@@ -7,7 +7,7 @@ Registro de hechos, relaciones, chistes recurrentes, lugares y temas ya usados e
 ## Reglas de Continuidad Transversales
 
 - **Solo Fernanda anota.** La libreta de pistas y el acto de escribir/apuntar son exclusivos de Fernanda. **Xolo no anota ni lleva cuentas de nada** — el gag de "la cuenta de errores de Ajolote" no existe en la serie (se eliminó de Ep. 3 y Ep. 4).
-- **La Abuela solo cocina de su lista.** Todo lo que la Abuela le da de comer a Ajolote sale de `world.md` → Comida de la Abuela. Usados hasta ahora: pozole (Ep. 1), atole de limón (Ep. 3), guayabas para el agua (Ep. 4), sopa de fideo (Ep. 5), tamales de frijol y gelatina de fresa (Ep. 6), quesadillas de flor de calabaza (Ep. 7), quesadillas del desayuno y agua de coco comprada en la playa (Ep. 8).
+- **La Abuela solo cocina de su lista.** Todo lo que la Abuela le da de comer a Ajolote sale de `world.md` → Comida de la Abuela. Usados hasta ahora: pozole (Ep. 1), atole de limón (Ep. 3), guayabas para el agua (Ep. 4), sopa de fideo (Ep. 5), tamales de frijol y gelatina de fresa (Ep. 6), quesadillas de flor de calabaza (Ep. 7), quesadillas del desayuno y agua de coco comprada en la playa (Ep. 8), camote en dulce (Ep. 9).
 
 ## Hechos Establecidos por Episodio
 
@@ -101,6 +101,20 @@ Registro de hechos, relaciones, chistes recurrentes, lugares y temas ya usados e
 - Datos educativos: marea (el mar sube y baja dos veces al día; "dicen que la jala la Luna"; la rayita marca hasta dónde llegó el agua; arena mojada vs. seca); La Quebrada (unos 35 metros, "como un edificio de doce pisos"; canal angosto y poco hondo; saltan justo cuando entra la ola; capillita de la Virgen de Guadalupe; antorchas de noche; entrenan desde niños, "esto no se intenta en casa"). Verificar antes de producción: medidas del canal, horarios, antorchas, marea en Acapulco, "Pacífico = tranquilo".
 - Fernanda, Kevin, Don Pepe, Doña Chelo y Michu **no** aparecen.
 
+### Episodio 9 — El Caso de las Huellas en la Azotea
+
+- **Misterio doméstico ligero, sin antagonista; foco: la amistad Ajolote-Xolo.** Unas huellas de lodo en la azotea de la vecindad (tras la lluvia de la noche anterior) son de Xolo, que sube cada noche a revisar tres cosas: el mercado, la esquina donde se escondía de los cuetes y la ventana de Ajolote. Ajolote nombra el caso en voz alta: "El Caso de las Huellas en la Azotea".
+- **Ajolote sospecha pero no acusa** ("Para acusarte a ti necesito muchas [pruebas]. Prefiero que me lo cuentes tú"; eco del Ep. 4). Xolo se hace el misterioso e intenta distraerlo (la "mariposa" que es una bolsa de plástico, "vamos al mercado", un fantasma "chiquito"). Primer desacuerdo íntimo: "Pensé que éramos un equipo" / "Los equipos se cuentan las cosas".
+- **Escena central (azotea de noche):** Ajolote sube en pijama de luchadores, capa y máscara; confunde una sábana con un fantasma. Xolo confiesa: "Cuando uno no ha tenido casa, se acostumbra a revisar que el techo siga ahí. Y luego uno tiene casa... y se queda revisando. Por si acaso." Deja ver que lo que cuida es a Ajolote ("Dije vecindario"). Ajolote confiesa que él también lo revisa a él de noche ("Yo también te reviso"). Xolo: "Los dos somos malísimos detectives: nos vigilamos uno al otro y ninguno duerme." Hacen un trato: revisan juntos.
+- **Eco del Ep. 1:** los cacahuates japoneses "para emergencias" (ahora los dos citan la escena: "¿Nada más cacahuates? Yo esperaba algo más elegante" / "Esto es una emergencia" / "Gracias"). **El nombre de antes de Xolo sigue sin recordarse**; el de ahora "lo armamos entre tu abuela y tú. Yo nada más lo acorté." / "Quedó perfecto." El origen de su habla no se toca.
+- **Paliacate rojo:** Ajolote le regala a Xolo un paliacate rojo, cortado de un mantel, con un ajolote dibujado en plumón ("uniforme de compañero oficial"). Xolo: "¿Sidekick?" / "¡Compañero!" / "...Eso me gusta más." Coincide con el paliacate que Xolo lleva en las ilustraciones de los banners. Xolo lo lleva desde aquí.
+- **Momento ambiguo de "poderes":** Ajolote despierta justo cuando Xolo sale y "supo que no estaba". Xolo: "...Espera. ¿Cómo supiste?" → "Tienes el sueño ligero. Es lo más probable."
+- **Doña Chelo y Michu:** su pista viene dentro de un cuento larguísimo (la boda de su comadre Concha, de Iztapalapa, con el señor de las piñatas, y el pastel derretido). Michu "sabe cosas": mira a Xolo "distinto" y lo saluda cada noche desde la ventana ("Sí sabía"). Primera vez que Xolo admite que Michu tenía razón.
+- **Abuela:** responde con indiferencia ("Qué bueno, mijo. Tiende esa sábana"); da la razón de los tinacos en la azotea; los encuentra dormidos junto al tinaco, tapados con la sábana que había sido "fantasma". **Camote en dulce** con piloncillo y canela (agregado a `world.md`).
+- **Chistes recurrentes nuevos:** "Es una escalera. No es el Everest."; el tinaco como "nave espacial" y su eco ("Se llama eco"); los chupacabras "son del campo"; "Qué buen razonamiento. Qué lástima gastarlo en esto."; el camotero como "reloj" de Xolo ("Huele a las once de la noche").
+- **Datos educativos (repartidos, sin sermón):** la azotea de la vecindad (tinacos, tendederos, muro bajo); por qué los tinacos están arriba (el agua llega "flaquita" y se junta arriba para bajar con fuerza por los tubos); el silbido del camotero. Verificar antes de producción: la explicación del tinaco, el silbido del camotero a las once de la noche y que se vea la Arena México desde esa azotea.
+- Fernanda, Kevin y Don Pepe **no** aparecen. Ajolote sigue sin gastar sus ahorros.
+
 ## Lugares Usados
 
 - Colonia Doctores (calles del barrio, mercado, vecindad) — Episodio 1.
@@ -111,6 +125,7 @@ Registro de hechos, relaciones, chistes recurrentes, lugares y temas ya usados e
 - Vecindad (cocina y patio con macetas) — Episodio 6.
 - **Xochimilco** (embarcadero, canales, chinampa de la mamá de Don Chuy, ahuejote con raíces) y vecindad (patio) — Episodio 7.
 - **Acapulco** (playa de la bahía, casita de huéspedes, mirador de **La Quebrada**) — Episodio 8. Primer episodio fuera de la Ciudad de México.
+- Vecindad (**azotea** con tinacos y tendederos, escalera de metal, patio con la silla de Doña Chelo, cocina) — Episodio 9.
 
 ## Temas Educativos Usados
 
@@ -123,6 +138,7 @@ Registro de hechos, relaciones, chistes recurrentes, lugares y temas ya usados e
 - Comida mexicana y tradiciones familiares (epazote, tamales de frijol, gelatina con fresas, receta heredada) — Episodio 6.
 - Chinampas / ecología (no flotan, ahuejotes, lodo del canal, chapines, lirio acuático invasor) y animales locales (el ajolote real: dónde vive, anfibio, branquias, regeneración, origen del nombre, en peligro) — Episodio 7.
 - El mar y la costa (la marea y la rayita de conchitas, arena mojada vs. seca) y los clavadistas de La Quebrada (altura, canal angosto, saltar con la ola, capillita, antorchas, entrenamiento desde niños) — Episodio 8.
+- Arquitectura de vecindad (la azotea y sus elementos: tinacos, tendederos, muro bajo; por qué el agua se junta arriba) y el camotero (su silbido de noche) — Episodio 9.
 
 ## Personajes Secundarios Usados (rotación)
 
@@ -141,9 +157,10 @@ Registro de hechos, relaciones, chistes recurrentes, lugares y temas ya usados e
 - Don Chuy (trajinero de Xochimilco, trajinera Lupita) — Episodio 7 (nuevo, reutilizable). Su mamá y su hermano solo se mencionan.
 - Don Nacho (vendedor de cocos en la playa de Acapulco) — Episodio 8 (nuevo, reutilizable).
 - Memo (clavadista de La Quebrada) — Episodio 8 (nuevo, reutilizable).
+- Doña Chelo y Michu — regresan en el Episodio 9 (Doña Chelo da la pista dentro de un cuento larguísimo; Michu "sabe cosas" y saluda a Xolo cada noche).
 
 ## Antagonistas / Fricción Usados
 
 - Episodios 1-3: sin antagonista ni fricción (origen, malentendido, misión de ayuda).
 - Episodio 4: primera fricción leve — Kevin como **falsa sospecha** (Ajolote lo acusa y se equivoca). Kevin no es antagonista real: termina ayudando. Regla del índice: Kevin no debe aparecer en el Episodio 5.
-- Episodios 5-8: sin antagonista ni fricción (explicación natural, misterio cálido, explicación natural, explicación natural). Regla del índice: Kevin vuelve a poder aparecer a partir del Ep. 9, no en episodios seguidos.
+- Episodios 5-9: sin antagonista ni fricción real (explicación natural, misterio cálido, explicación natural, explicación natural, misterio doméstico). En el Ep. 9 hay un desacuerdo íntimo entre Ajolote y Xolo (no es antagonismo). Regla del índice: Kevin no debe aparecer en episodios seguidos; está pendiente desde el Ep. 4.

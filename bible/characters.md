@@ -31,7 +31,7 @@
 
 **Edad:** Desconocida/adulto (Ajolote insiste en que es "muy viejo y muy sabio").
 
-**Apariencia:** Un Xoloitzcuintle (perro mexicano sin pelo), de tamaño mediano, piel gris-bronce, cejas expresivas que usa para su comedia física.
+**Apariencia:** Un Xoloitzcuintle (perro mexicano sin pelo), de tamaño mediano, piel gris-bronce, cejas expresivas que usa para su comedia física. Desde el Ep. 9 lleva un paliacate rojo con un ajolote dibujado, regalo de Ajolote ("uniforme de compañero oficial").
 
 **Personalidad:** Inteligente, seco y sarcástico, con excelente sentido del tiempo cómico. Tranquilo y algo indiferente. Quiere mucho a Ajolote pero con frecuencia tiene que regresarlo a la realidad.
 
