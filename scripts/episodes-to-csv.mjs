@@ -44,7 +44,7 @@ function parseEpisode(markdown) {
   return rows;
 }
 
-const files = (await readdir(episodesDir)).filter((f) => /^\d+.*\.md$/.test(f)).sort();
+const files = (await readdir(episodesDir)).filter((f) => /^S\d+E\d+.*\.md$/i.test(f)).sort();
 
 await rm(outDir, { recursive: true, force: true });
 await mkdir(outDir, { recursive: true });
