@@ -1,6 +1,6 @@
 <!-- D.R. © 2026 Bernardo Escalona Espinosa. -->
 
-# Episodio 2: El Caso del Tesoro en la Tianguis
+# Episodio 2: El Caso del Tesoro en el Tianguis
 
 **Duración estimada:** 6-7 minutos
 **Personajes en este episodio:** Narrador, Ajolote Azul, Fernanda, Don Pepe
@@ -35,7 +35,7 @@ NARRADOR:
 Pero Ajolote parecía ya no estar escuchando.
 
 AJOLOTE: [proud]
-Este caso se llamará... ¡El Caso del Tesoro en la Tianguis!
+Este caso se llamará... ¡El Caso del Tesoro en el Tianguis!
 
 AJOLOTE: [whispering]
 Sigamos la pista.
@@ -169,4 +169,4 @@ El siguiente misterio de Ajolote Azul está más cerca de lo que creen.
 - Es Don Pepe quien pierde y recupera el cacao.
 - Dato educativo: en el tianguis de Tlatelolco, los mexicas usaban granos de cacao como moneda (temas "Mercados / economía local" y "Los aztecas/mexicas").
 - Misterio tipo "malentendido" sin antagonista, según `series-bible.md`.
-- Ajolote anuncia el nombre del caso ("El Caso del Tesoro en la Tianguis") en voz alta — coincide con el título del episodio.
+- Ajolote anuncia el nombre del caso ("El Caso del Tesoro en el Tianguis") en voz alta — coincide con el título del episodio.

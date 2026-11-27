@@ -19,7 +19,7 @@ Registro de hechos, relaciones, chistes recurrentes, lugares y temas ya usados e
 - Cameo de Michu (gata de Doña Chelo) como pista falsa.
 - Se establece que Ajolote le pone nombre dramático a cada caso ("El Aullido en la Tormenta") — costumbre recurrente desde el episodio 1.
 
-### Episodio 2 — El Caso del Tesoro en la Tianguis
+### Episodio 2 — El Caso del Tesoro en el Tianguis
 
 - Primera aparición hablada de Fernanda y de Don Pepe.
 - Don Pepe pierde y recupera una bolsa de cacao rota (para hacer mole); no hay personajes nuevos en este episodio.

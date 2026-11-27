@@ -7,7 +7,7 @@
 | # | Título | Lugar | Tema educativo | Tipo de misterio | Personajes | ¿Especial? | Revisado |
 |---|---|---|---|---|---|---|---|
 | 1 | [El Aullido en la Tormenta](001-el-aullido-en-la-tormenta.md) | Colonia Doctores (calles del barrio, mercado, vecindad) | Animales locales (Xoloitzcuintle) / Lucha libre | Episodio de origen (sin antagonista) | Narrador, Ajolote Azul, Xolo, Abuela | No | 100% |
-| 2 | [El Caso del Tesoro en la Tianguis](002-el-caso-del-tesoro-en-la-tianguis.md) | Tianguis | Mercados / economía local / Los aztecas-mexicas | Malentendido | Narrador, Ajolote Azul, Fernanda, Don Pepe | No | 100% |
+| 2 | [El Caso del Tesoro en el Tianguis](002-el-caso-del-tesoro-en-el-tianguis.md) | Tianguis | Mercados / economía local / Los aztecas-mexicas | Malentendido | Narrador, Ajolote Azul, Fernanda, Don Pepe | No | 100% |
 | 3 | [Operación Cempasúchil](003-operacion-cempasuchil.md) | Colonia Doctores (vecindad, puesto de Don Pepe, calles del barrio) | Día de Muertos | Misión de ayuda (sin misterio) | Narrador, Ajolote Azul, Xolo, Abuela, Fernanda, Don Pepe, Doña Chelo | No | 100% |
 | 4 | [La Máscara Perdida de Arena México](004-la-mascara-perdida-de-arena-mexico.md) | Colonia Doctores (mercado, esquina de Kevin, Arena México / Dr. Lavista) | Lucha libre | Malentendido (falsa sospecha) | Narrador, Ajolote Azul, Xolo, Abuela, Don Pepe, Kevin, Don Beto (nuevo, incidental) | No | 50% |
 | 5 | [El Fantasma del Metro Balderas](005-el-fantasma-del-metro-balderas.md) | Metro Balderas (boca de la estación, vestíbulo, andén) / vecindad | El Metro | Explicación natural | Narrador, Ajolote Azul, Xolo, Abuela, Fernanda, Don Ramón (nuevo) | No | 100% |
