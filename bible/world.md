@@ -22,6 +22,7 @@
 - **Chapultepec** — el gran bosque/parque, el castillo y el zoológico; un buen escenario para episodios más grandes y aventureros.
 - **Coyoacán** — barrio colonial y colorido, conocido por La Casa Azul y su animado mercado y sus plazas; escenario ocasional para paseos de fin de semana.
 - **Xochimilco** — los canales, las chinampas (jardines flotantes) y las trajineras; hogar natural para episodios relacionados con el agua y la ecología.
+- **Acapulco** — viaje fuera de la ciudad: la playa de la bahía y La Quebrada (clavadistas); escenario de vacaciones, mar y costa (Ep. 8).
 - **Museos** (por ejemplo, el Museo Nacional de Antropología, el Templo Mayor) — episodios ocasionales de excursión escolar que se conectan directamente con temas de historia mexica/azteca.
 
 ## Comida de la Abuela
@@ -36,7 +37,8 @@ Lo que la Abuela le da de comer a Ajolote (y a Xolo, en su platito hondo en el s
 - **Tamales de frijol** — con epazote en el relleno, receta de la mamá de la Abuela; los prepara para la comida familiar del domingo (Ep. 6).
 - **Gelatina de fresa** — con fresas de verdad picaditas, el "otro secreto" de la Abuela (Ep. 6).
 - **Tostadas** — con frijoles, lechuga, crema y lo que haya; Ajolote las muerde de la orilla para que no se le rompan.
-- **Quesadillas** — de queso, de flor de calabaza o de papa, hechas en el comal; la Abuela las envuelve para el camino (flor de calabaza, Ep. 7).
+- **Quesadillas** — de queso, de flor de calabaza o de papa, hechas en el comal; la Abuela las envuelve para el camino (flor de calabaza, Ep. 7; las del desayuno en Acapulco, Ep. 8).
+- **Agua de coco** — fría, en el propio coco con popote; la Abuela se lo compra a un vendedor de playa en Acapulco ("sabe a vacaciones", Ep. 8).
 - **Guayabas** — en fruta o en agua fresca; la Abuela las compra con Don Pepe (Ep. 4).
 - **Tunas** — peladas y frías; la Abuela las pela sin picarse ni una vez, y Ajolote no entiende cómo.
 - **Mangos** — en rebanadas o con chile y limón; también del puesto de Don Pepe.
@@ -49,6 +51,7 @@ Lo que la Abuela le da de comer a Ajolote (y a Xolo, en su platito hondo en el s
 - Lucha libre — ligada directamente a la identidad de Ajolote y a la Colonia Doctores.
 - El Metro — cómo funciona, su papel en la vida diaria.
 - Chinampas — los jardines flotantes de Xochimilco y su antigua técnica de cultivo.
+- El mar y la costa — playa, marea, olas y los clavadistas de La Quebrada (Acapulco).
 - Los aztecas/mexicas — historia incrustada en la geografía y los museos de la ciudad.
 - Animales locales — perros callejeros, animales de mercado, especies nativas como el ajolote.
 - Comida mexicana — mercados, comida casera, platillos regionales.

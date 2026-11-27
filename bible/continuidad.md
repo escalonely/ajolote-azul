@@ -7,7 +7,7 @@ Registro de hechos, relaciones, chistes recurrentes, lugares y temas ya usados e
 ## Reglas de Continuidad Transversales
 
 - **Solo Fernanda anota.** La libreta de pistas y el acto de escribir/apuntar son exclusivos de Fernanda. **Xolo no anota ni lleva cuentas de nada** — el gag de "la cuenta de errores de Ajolote" no existe en la serie (se eliminó de Ep. 3 y Ep. 4).
-- **La Abuela solo cocina de su lista.** Todo lo que la Abuela le da de comer a Ajolote sale de `world.md` → Comida de la Abuela. Usados hasta ahora: pozole (Ep. 1), atole de limón (Ep. 3), guayabas para el agua (Ep. 4), sopa de fideo (Ep. 5), tamales de frijol y gelatina de fresa (Ep. 6), quesadillas de flor de calabaza (Ep. 7).
+- **La Abuela solo cocina de su lista.** Todo lo que la Abuela le da de comer a Ajolote sale de `world.md` → Comida de la Abuela. Usados hasta ahora: pozole (Ep. 1), atole de limón (Ep. 3), guayabas para el agua (Ep. 4), sopa de fideo (Ep. 5), tamales de frijol y gelatina de fresa (Ep. 6), quesadillas de flor de calabaza (Ep. 7), quesadillas del desayuno y agua de coco comprada en la playa (Ep. 8).
 
 ## Hechos Establecidos por Episodio
 
@@ -88,6 +88,19 @@ Registro de hechos, relaciones, chistes recurrentes, lugares y temas ya usados e
 - Datos educativos: las chinampas no flotan (las sostienen las raíces de los ahuejotes), tierra de lodo del fondo del canal, chapines, lirio acuático invasor, trajineras con nombre de mujer, ajolote (ver arriba).
 - Kevin, Don Pepe, Doña Chelo y Michu **no** aparecen. Sin antagonista.
 
+### Episodio 8 — El Caso del Castillo Desaparecido
+
+- **Episodio especial (viaje): Acapulco.** Primera salida de la Ciudad de México. Ajolote, Xolo y la Abuela viajan en camión (Xolo "hizo el viaje sentado en la ventana, con una cobijita" y "no quiere hablar de eso"). Duermen en una casita de huéspedes (ventilador de techo "con catarro"). Playa de la bahía sin nombre específico + La Quebrada.
+- **Explicación natural, sin antagonista:** el castillo de arena (cuatro torres, puente, foso, bandera con el pañuelo de la Abuela) lo deshace la **marea**, que de noche sube hasta la rayita de conchitas, palitos y algas. Pistas falsas: la raya ("territorio de piratas"), las huellas que llevan a Ajolote mismo, una gaviota que le roba la quesadilla. La Abuela sabía desde el inicio (por eso su silla "tan atrás") y los deja descubrirlo solos.
+- **Ajolote le pone nombre al caso en voz alta:** "El Caso del Castillo Desaparecido".
+- **Momento ambiguo de "poderes":** en La Quebrada, Ajolote susurra "Ahora" justo antes de que el clavadista salte; Xolo: "...Espera." y se explica solo ("Seguro vio cómo venía la ola").
+- **Núcleo emocional:** Ajolote solo se atreve a meterse al mar hasta las rodillas (las olas están bravas). Memo, el clavadista, le dice que a él le da miedo todas las veces ("el día que no me dé miedo, ese día no salto") y que empezó "desde una piedra que me llegaba a la cintura". Ajolote termina entrando "hasta donde empiezan los shorts". Xolo: "Progreso." Eco del Ep. 5.
+- **Personajes nuevos (reutilizables):** **Don Nacho**, vendedor de cocos ("luchador de cocos", treinta años; hielera con ruedas, machete que no se toca). **Memo**, clavadista de La Quebrada (tutea a Ajolote, "campeón"). Al saber que Xolo habla, Don Nacho: "¿Habla?" / Abuela: "Cuando le conviene."
+- **Chistes y detalles nuevos:** la Abuela con delantal en la playa y su bolsa "sin fondo" (sombreros, bloqueador, la cobija "por si refresca" que sí hace falta de noche); el bloqueador en Xolo ("parezco concha de vainilla"); Xolo "perro de sombra"; Ajolote reta a la "ola cobarde" y a la Luna ("La Luna ni sabe que existes." / "Ahora sí."); el foso de Xolo ("Mi foso funciona"); la cumbia que se le pega a la Abuela (baila con Ajolote) y la cola de Xolo que sigue el ritmo ("Es la arena"); Ajolote cuenta a todo el mundo que existen los ajolotes (semilla del Ep. 7).
+- **Comida de la Abuela:** quesadillas del desayuno; **agua de coco** (nuevo; agregado a `world.md`), pagada por la Abuela; Ajolote no gasta sus ahorros (los cincuenta pesos del Ep. 7 siguen en el cochinito; sigue debiendo seis pesos a Fernanda).
+- Datos educativos: marea (el mar sube y baja dos veces al día; "dicen que la jala la Luna"; la rayita marca hasta dónde llegó el agua; arena mojada vs. seca); La Quebrada (unos 35 metros, "como un edificio de doce pisos"; canal angosto y poco hondo; saltan justo cuando entra la ola; capillita de la Virgen de Guadalupe; antorchas de noche; entrenan desde niños, "esto no se intenta en casa"). Verificar antes de producción: medidas del canal, horarios, antorchas, marea en Acapulco, "Pacífico = tranquilo".
+- Fernanda, Kevin, Don Pepe, Doña Chelo y Michu **no** aparecen.
+
 ## Lugares Usados
 
 - Colonia Doctores (calles del barrio, mercado, vecindad) — Episodio 1.
@@ -97,6 +110,7 @@ Registro de hechos, relaciones, chistes recurrentes, lugares y temas ya usados e
 - **Metro Balderas** (boca de la estación con jardinera, vestíbulo/taquillas, torniquetes, andén de Línea 1) y vecindad — Episodio 5. Se mencionan Pino Suárez y la Ciudadela.
 - Vecindad (cocina y patio con macetas) — Episodio 6.
 - **Xochimilco** (embarcadero, canales, chinampa de la mamá de Don Chuy, ahuejote con raíces) y vecindad (patio) — Episodio 7.
+- **Acapulco** (playa de la bahía, casita de huéspedes, mirador de **La Quebrada**) — Episodio 8. Primer episodio fuera de la Ciudad de México.
 
 ## Temas Educativos Usados
 
@@ -108,6 +122,7 @@ Registro de hechos, relaciones, chistes recurrentes, lugares y temas ya usados e
 - El Metro (pictogramas y su razón, el cañón de Balderas / la Ciudadela, efecto pistón del aire en los túneles, templo de Ehécatl en Pino Suárez) — Episodio 5.
 - Comida mexicana y tradiciones familiares (epazote, tamales de frijol, gelatina con fresas, receta heredada) — Episodio 6.
 - Chinampas / ecología (no flotan, ahuejotes, lodo del canal, chapines, lirio acuático invasor) y animales locales (el ajolote real: dónde vive, anfibio, branquias, regeneración, origen del nombre, en peligro) — Episodio 7.
+- El mar y la costa (la marea y la rayita de conchitas, arena mojada vs. seca) y los clavadistas de La Quebrada (altura, canal angosto, saltar con la ola, capillita, antorchas, entrenamiento desde niños) — Episodio 8.
 
 ## Personajes Secundarios Usados (rotación)
 
@@ -124,9 +139,11 @@ Registro de hechos, relaciones, chistes recurrentes, lugares y temas ya usados e
 - Don Pepe — regresa en el Episodio 6 (ayuda en la cocina de la Abuela).
 - Fernanda — regresa en el Episodio 7 (papel central: experimento y deducción; primera vez que se equivoca).
 - Don Chuy (trajinero de Xochimilco, trajinera Lupita) — Episodio 7 (nuevo, reutilizable). Su mamá y su hermano solo se mencionan.
+- Don Nacho (vendedor de cocos en la playa de Acapulco) — Episodio 8 (nuevo, reutilizable).
+- Memo (clavadista de La Quebrada) — Episodio 8 (nuevo, reutilizable).
 
 ## Antagonistas / Fricción Usados
 
 - Episodios 1-3: sin antagonista ni fricción (origen, malentendido, misión de ayuda).
 - Episodio 4: primera fricción leve — Kevin como **falsa sospecha** (Ajolote lo acusa y se equivoca). Kevin no es antagonista real: termina ayudando. Regla del índice: Kevin no debe aparecer en el Episodio 5.
-- Episodios 5-7: sin antagonista ni fricción (explicación natural, misterio cálido, explicación natural).
+- Episodios 5-8: sin antagonista ni fricción (explicación natural, misterio cálido, explicación natural, explicación natural). Regla del índice: Kevin vuelve a poder aparecer a partir del Ep. 9, no en episodios seguidos.
