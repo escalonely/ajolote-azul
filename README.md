@@ -20,6 +20,7 @@ Los guiones se escriben para producirse con motores de texto a voz por IA como E
   - [`voice-bible.md`](bible/voice-bible.md) — dirección de voz por personaje y convenciones de guion para texto a voz.
   - [`continuidad.md`](bible/continuidad.md) — registro de lugares, temas, personajes y hechos ya usados, para mantener consistencia entre episodios.
 - [`episodes/`](episodes/) — guiones de los episodios, uno por archivo. Ver [`index.md`](episodes/index.md) para el mapa de la Temporada 1.
+- [`audio/`](audio/) — audio de la serie. Por ahora, el jingle de apertura (`jingle-ajolote-azul.wav`, ~12 s), generado con [`scripts/generate-jingle.mjs`](scripts/generate-jingle.mjs).
 - [`research/`](research/) — investigación factual de apoyo, usada para anclar los episodios en la cultura e historia real de la Ciudad de México.
 
 ## Estado
@@ -52,6 +53,7 @@ Scripts are written to be produced with AI text-to-speech engines such as Eleven
   - [`voice-bible.md`](bible/voice-bible.md) — per-character voice direction and text-to-speech script conventions.
   - [`continuidad.md`](bible/continuidad.md) — tracker of locations, themes, characters, and facts already used, to keep episodes consistent.
 - [`episodes/`](episodes/) — episode scripts, one file per episode. See [`index.md`](episodes/index.md) for the Season 1 map.
+- [`audio/`](audio/) — series audio. For now, the opening jingle (`jingle-ajolote-azul.wav`, ~12 s), generated with [`scripts/generate-jingle.mjs`](scripts/generate-jingle.mjs).
 - [`research/`](research/) — supporting factual research used to ground episodes in real Mexico City culture and history.
 
 ## Status
