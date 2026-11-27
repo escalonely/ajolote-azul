@@ -25,7 +25,7 @@ NARRADOR:
 Para Ajolote Azul, el viernes es el mejor día de la semana. Para Xolo, es el día en que más gente le pisa la cola.
 
 ABUELA:
-Ajolote, ve con Pepe y tráeme unas guayabas para el agua. Y dile que... [pause] No. Nada. Nada más las guayabas.
+Ajolote, ve con Pepe y tráeme unas guayabas para el agua. Y dile tambien que... [pause] No. Nada. Nada más las guayabas.
 
 XOLO: [suspicious]
 ¿Qué era lo otro?
@@ -34,7 +34,7 @@ ABUELA: [unbothered]
 Nada que te importe, Xolo. Ándale, que se me hace tarde.
 
 XOLO: [dry]
-Ya. Sospechoso.
+Hmm... Sospechoso.
 
 NARRADOR:
 Xolo no dijo nada más. Pero levantó una ceja, y la dejó levantada un buen rato.
@@ -118,7 +118,13 @@ XOLO: [warning]
 Ajolote...
 
 NARRADOR:
-TODO: explica el background de Kevin
+Kevin iba en la misma escuela que Ajolote, pero nunca se habían llevado muy bien. En toda la escuela, Kevin tenía fama de presumido: siempre traía algo nuevo, y siempre se aseguraba de que todos lo notaran.
+
+NARRADOR:
+Su papá tenía mucho dinero, porque era dueño de un negocio de partes de automóvil en la colonia: llantas, espejos, faros... todo lo que le hace falta a un coche. Y Kevin, claro, nunca perdía la oportunidad de recordárselo a todos.
+
+NARRADOR:
+Así que, para Ajolote, Kevin era el sospechoso perfecto.
 
 AJOLOTE:
 ¡Kevin la vio, Kevin dijo que estaba vieja, y hoy Kevin tiene "una mejor"! ¡Es obvio!
@@ -130,7 +136,7 @@ XOLO: [sighs]
 Don Pepe, guárdenos las guayabas. Esto va a tardar.
 
 NARRADOR:
-Encontraron a Kevin donde siempre está los viernes: en la banqueta de la esquina, recargado en la pared como si la pared fuera suya. Y en la cabeza traía... una máscara. Dorada. Con brillitos.
+Encontraron a Kevin donde siempre está los viernes: en la banqueta de la esquina, recargado en la pared como si la pared fuera suya. Y en la cabeza traía... una máscara. Dorada. Con brillitos. Pero NO era la máscara de Don Pepe.
 
 AJOLOTE: [gasps]
 ¡Ahí está!
@@ -139,7 +145,7 @@ XOLO:
 Ajolote, espera—
 
 AJOLOTE: [dramatic]
-¡Kevin! ¡En nombre de la Colonia Doctores, entrega esa máscara!
+¡Kevin! ¡En nombre de la Justicia, entrega esa máscara!
 
 KEVIN: [cool]
 ¿Qué onda, Ajolote? ¿Y ahora qué te pasa?
@@ -147,14 +153,11 @@ KEVIN: [cool]
 NARRADOR:
 Kevin se levantó la máscara nada más lo suficiente para verlos con cara de fastidio.
 
-KEVIN:
-¿Todavía con la capa? Ya estás grande para eso, carnal. Los superhéroes de mentiras se acaban como a los siete.
-
 AJOLOTE: [firm]
-No cambies de tema. La máscara de Don Pepe desapareció. Tú la viste ayer. Dijiste que tenías una mejor. Y hoy traes una máscara dorada. [pause] Caso cerrado.
+La máscara de Don Pepe desapareció. Tú la viste ayer. Presumiste que tenías una mejor. Y hoy traes... [hesitant] una máscara parecida.
 
 KEVIN: [offended]
-¿Yo? ¿Yo, robarme una máscara vieja que huele a mango? Por favor. Esta la compré ayer con el señor de afuera de la Arena. Con mi dinero. Todavía trae la etiqueta, mira.
+¿Crees que yo iba a robarme esa máscara vieja y descolorida? Por favor. Esta la compré ayer afuera de la Arena, saliendo de ver las luchas. Con mi dinero. Todavía trae la etiqueta, mira.
 
 NARRADOR:
 Y sí. Del cuello de la máscara colgaba una etiquetita blanca, con el precio.
@@ -181,22 +184,22 @@ AJOLOTE: [deflated]
 ...No es la de Don Pepe.
 
 XOLO:
-No. Te lo dije. Una corazonada con capa.
+No. Traté de decírtelo.
 
 AJOLOTE: [grumbling]
-La otra vez la corazonada sí funcionó.
+La vez pasada mi corazonada sí funcionó.
 
 XOLO:
-La otra vez no acusaste a nadie.
+Así son las corazonadas. Aveces se vuelven realidad, y aveces no.
 
 KEVIN: [smug]
-¿Ven? El gran detective de la cuadra, acusando a la gente decente. [pause] Aunque... ¿en serio se perdió la máscara de Don Pepe?
+¿Ven? El gran detective de la cuadra, acusando a la gente inocente. [pause] Aunque... ¿en serio se perdió la máscara de Don Pepe?
 
 AJOLOTE:
-Sí. Y está muy triste. No me preguntó contra quién lucho hoy.
+Sí. Y está muy triste. Ni siquiera me preguntó contra quién lucho hoy.
 
 NARRADOR:
-Kevin no dijo nada por un momento. En la Colonia Doctores, todo el mundo sabe que Don Pepe siempre pregunta.
+Kevin no dijo nada por un momento. 
 
 KEVIN: [reluctant]
 Mira. Si alguien quisiera vender una máscara vieja, o arreglarla, o lo que sea... nada más hay un lugar por aquí. Con Don Beto, el que vende máscaras afuera de la Arena. Él conoce todas las máscaras de la colonia. [pause] Yo los llevo. Pero nada más porque no tengo nada que hacer.
@@ -214,7 +217,7 @@ XOLO: [dry]
 Ya veremos.
 
 NARRADOR:
-La Arena México está en la calle Doctor Lavista, y aunque todavía era de tarde, ya parecía noche de fiesta. Los puestos ocupaban toda la banqueta: máscaras colgadas en hileras, plateadas, rojas, negras con rayos, azules con estrellas. Cientos de ojos de tela mirando a la calle.
+La Arena México está en la calle Doctor Lavista, y aunque todavía era temprano, ya parecía noche de fiesta. Los puestos ocupaban toda la banqueta: máscaras colgadas en hileras, plateadas, rojas, negras con rayos, azules con estrellas. 
 
 [SFX: calle llena de gente, vendedores, música de bocina a lo lejos]
 
@@ -240,7 +243,7 @@ DON BETO: [distracted]
 Todos los que vienen aquí andan buscando una máscara, Kevin.
 
 AJOLOTE:
-No, señor. Una que ya existe. Es dorada, con alitas verdes a los lados. Es de Don Pepe, el de la fruta del mercado.
+No, señor. Una máscara vieja. Es dorada, con alitas verdes a los lados. Es de Don Pepe, el de la fruta del mercado.
 
 NARRADOR:
 Don Beto dejó de coser. Los miró por encima de los lentes.
@@ -251,14 +254,14 @@ DON BETO:
 AJOLOTE: [serious]
 Porque Don Pepe la perdió, y está triste, y yo soy Ajolote Azul, defensor de la colonia.
 
-DON BETO: [pause]
+DON BETO:
 Ajá. [pause] ¿Y tú, chamaco, sabes para qué usa máscara un luchador?
 
 AJOLOTE:
 ¿Mande?
 
 DON BETO:
-Que si sabes para qué es la máscara.
+Que si sabes por qué muchos luchadores usan máscara.
 
 AJOLOTE:
 Para... ¿que no sepan quién es?
@@ -267,25 +270,22 @@ DON BETO:
 Eso es lo de menos. La máscara es quien *decide* ser cuando se sube al ring. Por eso, cuando dos luchadores apuestan la máscara, el que pierde se la tiene que quitar enfrente de todos, y decir su nombre de verdad. Ese día, ese luchador ya no vuelve a ser el mismo.
 
 KEVIN: [showing off]
-Máscara contra cabellera. El que pierde, o se quita la máscara, o lo rapan ahí mismo. Eso yo lo sabía.
+Máscara contra cabellera. El que pierde, o se quita la máscara, o lo rapan ahí mismo.
 
 DON BETO:
-Sí, Kevin, tú sabes todo. [pause] ¿Y sabías que la primera máscara de luchador la hizo un zapatero? De cuero, como un zapato. El pobre luchador casi no podía respirar.
+¿Y sabías que la primera máscara de luchador la hizo un zapatero? De cuero, como un zapato. [chuckling] El pobre luchador casi no podía respirar.
 
 KEVIN: [pause]
 ...Eso no lo sabía.
-
-XOLO: [dry]
-Primera vez en la historia.
 
 NARRADOR:
 Don Beto se agachó debajo de su mesa, donde había cajas y cajas de máscaras, y empezó a buscar. Pero antes de que encontrara nada, Ajolote ya estaba señalando.
 
 AJOLOTE:
-Esa. La de la caja de atrás. La que está tapada con el trapo azul.
+Esa. La de la caja de atrás. La que está cerrada.
 
 NARRADOR:
-Don Beto levantó el trapo. Y ahí estaba: dorada, con alitas verdes, un poco despintada de tanto sol... y con una costura nueva, todavía a medio terminar, justo donde antes tenía una rotura.
+Don Beto abrió la caja. Y ahí estaba: dorada, con alitas verdes, un poco despintada de tanto sol... y con una costura nueva, todavía a medio terminar, justo donde antes tenía una rotura.
 
 DON BETO: [surprised]
 ¿Cómo supiste que estaba en esa?
@@ -308,9 +308,6 @@ XOLO: [muttering]
 KEVIN:
 El perro eres tú.
 
-XOLO: [pause]
-No ayudas, Kevin.
-
 DON BETO:
 Bueno, pues ya la encontraron. Pero yo no me la robé, ¿eh? Me la trajo una señora esta mañana. Con delantal. Muy decidida. Me dijo: "Don Beto, me la cose bien, para hoy que es viernes, porque Pepe no se va a dar cuenta hasta que..." Y ya no oí lo demás, porque se fue platicando sola.
 
@@ -321,10 +318,10 @@ AJOLOTE: [gasps]
 ...Mi abuela.
 
 XOLO:
-Con delantal. Muy decidida. Sí. Su abuela.
+Con delantal. Muy decidida. Sí. La abuela.
 
 NARRADOR:
-De regreso al mercado, Ajolote traía la máscara en las dos manos, como si fuera de cristal. Don Beto le había terminado la costura ahí mismo, en tres minutos, y no les cobró ni un peso. "Ya me pagó la señora", dijo. "Y con propina."
+De regreso al mercado, Ajolote traía la máscara en las dos manos, como si fuera de cristal. Don Beto le había terminado la costura ahí mismo, en tres minutos, y no les cobró ni un peso. "Ya me pagó la señora", dijo. "Con propina y todo."
 
 NARRADOR:
 Y en el puesto de la fruta, sentada en el banquito de Don Pepe, con las guayabas ya en una bolsa, estaba la Abuela.
@@ -333,7 +330,7 @@ ABUELA: [unbothered]
 Ya ven. Hasta que llegan. Como no volvían con mis guayabas, vine yo.
 
 AJOLOTE: [outraged]
-¡Abuela! ¡Te llevaste la máscara de Don Pepe!
+¡Abuela! ¡Tu te llevaste la máscara de Don Pepe!
 
 ABUELA:
 Me la llevé a *arreglar*. Tenía una rotura del tamaño de mi mano, y tu Don Pepe nunca se iba a dar el tiempo. Se lo dije ayer, mijo. Le dije: "Pepe, me la llevo con Beto". Y él me dijo: "Sí, sí, comadre, lo que quieras."
@@ -342,7 +339,7 @@ DON PEPE: [sheepish]
 Es que estaba atendiendo a la señora de la papaya...
 
 ABUELA:
-Ahí está. Decir "sí, sí, lo que quieras" es decir que sí. [pause] Bueno. La próxima vez te lo digo cuando no haya papaya.
+Ahí está. Decir "sí, sí, lo que quieras" es decir que sí. [pause] Bueno. La próxima vez te lo digo cuando no estés vendiendo papayas.
 
 XOLO: [dry]
 Y por eso en la mañana no me quiso decir "lo otro".
@@ -354,10 +351,7 @@ AJOLOTE: [indignant]
 ¡Hice un caso de todos modos!
 
 ABUELA: [warm]
-Ya vi, mijo. Ya me contó Kevin desde la esquina que andabas acusando a la gente decente.
-
-KEVIN: [smug]
-Palabras suyas, no mías.
+Ya vi, mijo. Bueno, lo importante es que Pepe ya tiene su máscara y quedó como nueva.
 
 NARRADOR:
 Don Pepe no estaba escuchando a nadie. Tenía la máscara en las manos, y le pasaba el dedo por la costura nueva, despacito.
@@ -402,25 +396,19 @@ AJOLOTE: [beaming]
 ¡Contra el misterio, Don Pepe! ¡Y gané!
 
 XOLO:
-Ganó su abuela. Tú acusaste a un niño con etiqueta.
+Ganó más bien tu abuela. Tú acusaste a Kevin.
 
 KEVIN:
 Yo desde el principio dije que estaba con Don Beto. Fue idea mía.
-
-XOLO:
-Tú dijiste "no tengo nada que hacer".
-
-KEVIN:
-Es lo mismo.
 
 NARRADOR:
 Don Pepe se rió, y empezó a echar guayabas en una bolsa, y luego mangos, y luego unas mandarinas, sin que nadie se las pidiera.
 
 DON PEPE:
-Hoy no hay descuento de detective. Hoy hay fruta gratis para todos. Hasta para el acusador.
+Hoy no hay descuento de detective. Hoy hay fruta gratis para todos. 
 
 AJOLOTE: [proud]
-Descuento de detective: ciento diez por ciento.
+Descuento de detective: ciento diez por ciento. >>>>>>>>>>
 
 XOLO:
 Eso no existe.
@@ -464,7 +452,7 @@ El siguiente misterio de Ajolote Azul está más cerca de lo que creen.
 
 ## Notas de Continuidad
 
-- **Primera aparición hablada de Kevin "El Presumido".** Se establecen sus rasgos: se burla de la máscara/capa de Ajolote ("ya estás grande para eso"), presume datos ("aquí hay luchas desde 1933"), ayuda a regañadientes ("nada más porque no tengo nada que hacer") y al final dice que fue idea suya. Vive en "la vecindad de la esquina". Es la primera vez que oye hablar a Xolo; finge que ya sabía.
+- **Primera aparición hablada de Kevin "El Presumido".** Se establecen sus rasgos: se burla de la máscara/capa de Ajolote ("ya estás grande para eso"), presume datos ("aquí hay luchas desde 1933"), ayuda a regañadientes ("nada más porque no tengo nada que hacer") y al final dice que fue idea suya. Vive en "la vecindad de la esquina". Va a la misma escuela que Ajolote, pero no se llevan muy bien; tiene fama de presumido. Su papá tiene mucho dinero: es dueño de un negocio de partes de automóvil en la colonia. Es la primera vez que oye hablar a Xolo; finge que ya sabía.
 - Kevin compra una máscara dorada con brillitos (con etiqueta) en los puestos de afuera de la Arena; termina el episodio yéndose a la función con ella puesta, "no es que me guste".
 - **Tipo: malentendido, con falsa sospecha.** Ajolote acusa a Kevin sin pruebas y se equivoca. Xolo se lo había advertido ("una corazonada con capa") y le recuerda que la "señal" del Episodio 3 funcionó porque entonces no acusó a nadie.
 - **Resolución impulsada por debilidades de la biblia:** la Abuela se llevó la máscara a arreglar "por el bien" de Don Pepe (su debilidad de meterse por el bien de otros); Don Pepe dijo "sí, sí, comadre, lo que quieras" distraído con una clienta (su debilidad de distraerse cuando llega un cliente). Se plantó al inicio: la Abuela casi le da un recado a Ajolote y se arrepiente; Xolo lo nota ("Sospechoso") y levanta la ceja.
