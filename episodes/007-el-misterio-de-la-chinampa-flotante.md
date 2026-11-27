@@ -67,7 +67,7 @@ AJOLOTE:
 Fue por una buena causa.
 
 NARRADOR:
-Fueron dos camiones: uno tan lleno que Ajolote viajó parado, agarrado de una barra, y otro que olía a pan. Xolo dijo que no se quejó ni una vez. Para ser justos, se quejó nueve.
+Fueron dos camiones: uno tan lleno que Ajolote viajó parado, agarrado de una barra, y otro que olía a pan. Ajolote juró que no se quejó ni una vez. Para ser justos, se quejó nueve.
 
 [SFX: embarcadero, agua, voces, un mariachi lejano]
 
@@ -102,7 +102,7 @@ NARRADOR:
 Sacó con las dos manos el billete de cincuenta pesos y se lo enseñó a Don Chuy.
 
 DON CHUY: [laughs]
-Con eso, joven, apenas alcanza para el agua. Guárdelo. Pero déle la vuelta y dígame qué ve.
+Con eso, mijo, apenas alcanza para el agua. Guárdalo. Pero dale la vuelta y dime qué ves.
 
 NARRADOR:
 Ajolote le dio la vuelta. Atrás del billete había un dibujo de agua, con árboles flaquitos y altos, y cuadros de tierra sembrada. Y en el centro, un animalito de cabeza ancha, con plumitas a los lados, que sonreía como si supiera un chiste.
@@ -111,7 +111,7 @@ AJOLOTE: [whispering]
 Hay un animalito. Con plumitas. Y sonríe.
 
 DON CHUY:
-Es un ajolote. Y todo lo demás que ve ahí, los canales, los árboles, la tierra... es lo que va a ver hoy. Ya viene en el billete.
+Es un ajolote. Y todo lo demás que ves ahí, los canales, los árboles, la tierra... es lo que vas a ver hoy. Ya viene en el billete.
 
 AJOLOTE: [gasps]
 ¡Un ajolote! ¡Como yo!
@@ -123,7 +123,7 @@ AJOLOTE:
 ¿Existen de verdad? ¿O nada más los dibujaron?
 
 DON CHUY:
-Existen, joven. Viven aquí, en estos canales. En ningún otro lugar del mundo andan sueltos en el agua. Pero son tímidos: casi nadie los ve.
+Existen, mijo. Viven aquí, en estos canales. En ningún otro lugar del mundo andan sueltos en el agua. Pero son tímidos: casi nadie los ve.
 
 AJOLOTE: [determined]
 Entonces tengo dos misiones. Resolver el misterio de hoy... y conocer a mi tocayo.
@@ -146,7 +146,7 @@ NARRADOR:
 La trajinera se despegó del muelle sin hacer ruido. A los lados pasaban árboles flacos y altísimos, con las ramas hacia arriba, como peinados con cepillo. Ajolote iba en la orilla del barco, con la nariz casi pegada al agua, buscando.
 
 DON CHUY:
-Sin asomarse tanto, joven.
+Sin asomarte tanto, mijo.
 
 AJOLOTE:
 Perdón, Don Chuy. [pause] ¡Ahí! ¡Un ajolote!
@@ -188,7 +188,7 @@ FERNANDA:
 Mi libro dice "jardines flotantes". [pause] Pero no dice que persigan a la gente.
 
 NARRADOR:
-Don Chuy avanzó un buen tramo, y la isla, atrás, también. Avanzó otro, y la isla igual. Siempre a la misma distancia, como un perrito que no quiere perderse.
+Don Chuy avanzó un buen tramo, y la isla, atrás, también. Avanzó otro, y la isla igual. Siempre a la misma distancia, como un perrito que no quiere perderse. Don Chuy los miraba de reojo, sonriendo debajo del sombrero. Pero no dijo nada.
 
 AJOLOTE: [dramatic]
 ¡Este caso se llamará... el Misterio de la Chinampa Flotante!
@@ -202,6 +202,15 @@ AJOLOTE:
 AJOLOTE:
 ¡O una chinampa espía!
 
+XOLO:
+¿Espiando qué?
+
+AJOLOTE: [whispering]
+Las quesadillas de la Abuela.
+
+XOLO: [flat]
+Nos persigue una ensalada. Qué día.
+
 FERNANDA:
 Es una isla con plantas que se mueve. [pause] Si queremos saber si es una chinampa, necesitamos ver cómo es una chinampa de verdad.
 
@@ -211,10 +220,10 @@ Eso se arregla. Mi mamá tiene una aquí a la vuelta.
 [SFX: la trajinera entrando a un canal angosto, ramas rozando, pájaros]
 
 NARRADOR:
-El canal se hizo angosto. A los dos lados había tierra: cuadros largos y parejitos, verdes de lechugas, de acelgas, de cilantro, y unas matitas con botones naranjas que todavía no abrían.
+El canal se hizo angosto. A los dos lados había tierra: cuadros largos y parejitos, verdes de lechugas, de acelgas, de cilantro, y unas matitas chiquitas, de hojas con olor fuerte.
 
 DON CHUY:
-Esta es la chinampa de mi mamá. Esas matitas de allá son cempasúchil, para noviembre.
+Esta es la chinampa de mi mamá. Esas matitas de allá son cempasúchil. Todavía están chiquitas, pero para el otro noviembre van a llenar todo de naranja.
 
 AJOLOTE: [excited]
 ¡Operación Cempasúchil!
@@ -223,31 +232,61 @@ XOLO: [dry]
 No empieces.
 
 FERNANDA: [muttering]
-Alargada. Con el borde derecho. Con árboles flaquitos en todas las orillas, parados en fila.
+Alargada. Con la orilla recta. Con árboles flaquitos en todas las orillas, parados en fila.
 
 AJOLOTE:
-¡Igualita al billete!
+¡Igualita al billete! ¿Y por qué los árboles son tan flaquitos, Don Chuy?
 
 DON CHUY:
-Esos son ahuejotes. Se plantan en la orilla, y sus raíces se agarran de la tierra como deditos. Por eso la chinampa no se va a ningún lado. [pause] Y la tierra es lodo del fondo del canal, con hierba, una capa y otra y otra, hasta que sale del agua.
+Son ahuejotes. Se plantan en la orilla, y por debajo sus raíces se agarran de la tierra como deditos.
+
+FERNANDA: [quiet]
+¿Agarran la chinampa?
+
+DON CHUY:
+Bien agarradita. Por eso no se va a ningún lado.
+
+AJOLOTE:
+¿Y de qué es la tierra?
+
+DON CHUY:
+De lodo del fondo del canal. Una capita, y otra, y otra, hasta que sale del agua.
+
+AJOLOTE: [amazed]
+¿Es de lodo?
+
+DON CHUY: [warm]
+Lodo con mucho cariño, mijo.
 
 FERNANDA: [quiet]
 ...O sea que no flota.
 
 DON CHUY:
-Nunca flotó. Mucha gente lo dice, hasta los libros. Pero está bien agarradita.
+Nunca flotó, hija. Mucha gente lo dice, hasta los libros.
 
 NARRADOR:
 Fernanda miró su libreta. Ahí, subrayado dos veces, decía: "Las chinampas flotan." Apretó el lápiz. Y no tachó nada.
 
-FERNANDA: [quiet]
-Lo iba a poner en mi tarea.
+FERNANDA: [defensive]
+Mi libro dice que flotan. Lo iba a poner en mi tarea.
+
+AJOLOTE: [cheerful]
+A mí me pasa diario. Ayer dije que el señor del gas era un espía.
+
+XOLO:
+Y el lunes, que el camión de la basura nos perseguía.
+
+AJOLOTE:
+Es que iba por nuestra calle.
+
+XOLO: [flat]
+Iba por todas las calles. Es un camión de basura.
 
 AJOLOTE: [curious]
 Fernanda... ¿los detectives pueden equivocarse?
 
-FERNANDA: [pause]
-...No me gusta equivocarme delante de la gente.
+FERNANDA: [quiet]
+...No sé.
 
 AJOLOTE:
 Las buenas sí.
@@ -264,8 +303,17 @@ Vengan, les enseño cómo nace una lechuga.
 NARRADOR:
 Junto al agua había una cajita de madera con cuadritos de lodo oscuro, parejos, como galletas. De cada uno asomaban dos o tres lechuguitas del tamaño de una uña.
 
-DON CHUY:
-Les decimos chapines. Cortamos el lodo del fondo del canal en cuadritos, les ponemos semillas, y cuando ya tienen sus hojitas, se pasan a la chinampa.
+AJOLOTE: [curious]
+¿Son galletas?
+
+DON CHUY: [laughs]
+De lodo, mijo. Les decimos chapines. Cortamos el lodo del fondo del canal en cuadritos, les ponemos semillas, y cuando ya tienen sus hojitas, se pasan a la chinampa.
+
+XOLO:
+Ni lo pienses.
+
+AJOLOTE:
+¡No iba a hacer nada!
 
 AJOLOTE:
 Don Chuy... ¿aquí también viven los ajolotes?
@@ -277,7 +325,19 @@ AJOLOTE:
 ¿Y son peces?
 
 DON CHUY:
-No. Son anfibios. Primos de las ranas y de las salamandras. Y tienen un secreto: esas plumitas son branquias, con las que respiran debajo del agua. Casi todos los anfibios las pierden cuando crecen. El ajolote no. Se queda con sus plumitas de bebé toda la vida.
+Ni peces ni nada de eso. Son anfibios. Primos de las ranas y de las salamandras.
+
+AJOLOTE:
+¿Y las plumitas?
+
+DON CHUY:
+Con esas respiran debajo del agua. Se llaman branquias.
+
+FERNANDA: [muttering]
+Los renacuajos también tienen. Pero se les quitan cuando se vuelven rana.
+
+DON CHUY: [pleased]
+Eso mismo. Pero el ajolote es terco: nunca se las quita. Se queda con sus plumitas de bebé toda la vida.
 
 AJOLOTE: [slowly]
 O sea... que nunca está "muy grande" para nada.
@@ -286,7 +346,7 @@ NARRADOR:
 Xolo abrió la boca para decir algo seco. Y la volvió a cerrar.
 
 DON CHUY: [warm]
-Pues... crece, pero sí. Por dentro sigue siendo un poquito bebé. Y hay más: si pierde una patita, le sale otra. Igualita.
+Crece, mijo. Pero por dentro sigue siendo un poquito bebé. Y hay más: si pierde una patita, le sale otra. Igualita.
 
 AJOLOTE: [gasps]
 ¿Una patita nueva? ¡Es un superhéroe!
@@ -333,7 +393,7 @@ NARRADOR:
 Salieron del canalito. Y allá, entre el agua y el cielo, estaba otra vez la isla verde con sus flores moradas, más cerquita, y la capitana encima.
 
 FERNANDA: [muttering]
-Sin árboles. Sin orilla derecha. Y se mueve. [pause] No es una chinampa.
+Sin árboles. Sin orillas rectas. Y se mueve. [pause] No es una chinampa.
 
 XOLO:
 Mitad bien. Flota. Pero no es chinampa.
@@ -367,14 +427,14 @@ Un momento. Siento aire. Fresquito, de este lado, empujando hacia allá. Todo en
 FERNANDA:
 El viento. Es el viento el que la lleva.
 
-DON CHUY:
-Y eso que ven no es tierra, hija. Es lirio acuático: un tapete de lirios enredados, con las raíces colgando en el agua. Se juntan, y el viento se los lleva a donde quiere.
+DON CHUY: [laughing]
+Eso mismo. Qué bueno que lo descubrieron solos: ya me dolía la lengua de tanto callarme. Eso que ven no es tierra, hija. Es lirio acuático: un tapete de lirios enredados, con las raíces colgando en el agua. Se juntan, y el viento se los lleva a donde quiere.
 
 AJOLOTE: [dramatic]
 Se va a detener en aquel árbol.
 
 XOLO:
-Es el único árbol de este lado.
+Es el único árbol que hay en su camino.
 
 AJOLOTE:
 Se va a detener. Lo sé. Es una señal.
@@ -463,13 +523,19 @@ NARRADOR:
 Nadie le contestó, claro. Pero entre las raíces, el agua oscura hizo una burbujita.
 
 DON CHUY: [warm]
-El lirio es bonito, pero no es de aquí. Llegó de muy lejos, y como nadie se lo come, se pone a crecer y crecer. Hace un tapete tan grande que tapa la luz del agua y gasta el aire que respiran los de abajo.
+El lirio es bonito, pero no es de aquí. Llegó de muy lejos, y como nadie se lo come, se pone a crecer y crecer.
 
 AJOLOTE: [quiet]
-¿Y los ajolotes?
+¿Y qué tiene de malo?
 
 DON CHUY:
-Ya quedan poquitos, joven. Antes había muchísimos. Hoy hay que buscarlos con paciencia. Por eso cuidamos el agua, y por eso mañana vengo con mi hermano y sacamos este tapete. En cuanto se baje la familia de gallaretas.
+Que tapa la luz del agua. Y gasta el aire que respiran los de abajo.
+
+AJOLOTE: [quiet]
+¿Los ajolotes?
+
+DON CHUY:
+Ya quedan poquitos, mijo. Antes había muchísimos. Hoy hay que buscarlos con paciencia. Por eso mañana vengo con mi hermano y sacamos este tapete. En cuanto se baje la familia de gallaretas.
 
 NARRADOR:
 Con la pértiga, Don Chuy empujó el tapete con cuidado, un poquito lejos de las raíces, para que la luz volviera a entrar. Y entre las raíces, de nuevo, el agua brilló.
@@ -568,13 +634,13 @@ Pero ese niño ya estaba dormido, con una lata de lechuguitas en la ventana.
 ## Notas de Continuidad
 
 - **Episodio especial** (según el mapa de temporada): primera salida de la Colonia Doctores al sur de la ciudad (**Xochimilco**: embarcadero, canales, chinampa de la mamá de Don Chuy). Se llega en dos camiones (**Xolo no entra al Metro**, Ep. 5; pregunta "Dígame que no es el Metro").
-- **Personaje nuevo: Don Chuy**, trajinero de unos 30 años en el oficio; sombrero de palma, pértiga larguísima. Su trajinera es la **Lupita** (azul, arco de flores amarillas), llamada así por su mamá, dueña de una chinampa cercana (lechuga, acelga, cilantro, matitas de cempasúchil). Tiene un hermano. Primera vez que oye hablar a un perro: "Se acostumbra uno." Reutilizable.
-- **Tipo: explicación natural.** La "chinampa flotante" que "los sigue" es un tapete de lirio acuático a la deriva, empujado por el viento (no los seguía: iban en la misma dirección). Fernanda lo deduce con un experimento (pedir a Don Chuy que dé la vuelta); Xolo siente la dirección del viento por no tener pelo; Don Chuy identifica el lirio. De pasajera lleva una garza ("la capitana"); entre las hojas, una mamá gallareta con sus pollitos.
+- **Personaje nuevo: Don Chuy**, trajinero de unos 30 años en el oficio; sombrero de palma, pértiga larguísima. Su trajinera es la **Lupita** (azul, arco de flores amarillas), llamada así por su mamá, dueña de una chinampa cercana (lechuga, acelga, cilantro, matitas chiquitas de cempasúchil "para el otro noviembre": el episodio ocurre después de la Operación Cempasúchil del Ep. 3). Tiene un hermano. Primera vez que oye hablar a un perro: "Se acostumbra uno." **Tutea a los niños** ("mijo", "hija"; Ajolote y Xolo sí le dicen "usted") y se hace el desentendido ante la isla ("sonriendo debajo del sombrero") hasta que lo descubren solos: "Ya me dolía la lengua de tanto callarme." Reutilizable.
+- **Tipo: explicación natural.** La "chinampa flotante" que "los sigue" es un tapete de lirio acuático a la deriva, empujado por el viento (no los seguía: iban en la misma dirección). Fernanda lo deduce con un experimento (pedir a Don Chuy que dé la vuelta); Xolo siente la dirección del viento por no tener pelo; Don Chuy identifica el lirio. De pasajera lleva una garza ("la capitana"); entre las hojas, una mamá gallareta con sus pollitos. Teorías de Ajolote: "chinampa enamorada de la trajinera" y "chinampa espía" (de las quesadillas de la Abuela; Xolo: "Nos persigue una ensalada. Qué día.").
 - **Título "falso":** Xolo: "Mitad bien. Flota. Pero no es chinampa." / Ajolote: "Con la mitad me alcanza."
-- **El ajolote real (integrado aquí; el Ep. 8 ya parte de que Ajolote lo conoce).** Dato por Don Chuy: viven en los canales de Xochimilco (en estado silvestre solo ahí), tímidos, se esconden entre las raíces de los ahuejotes; son anfibios (primos de ranas y salamandras); las "plumitas" son branquias y las conservan toda la vida; si pierden una patita les sale otra; el nombre viene de *axólotl* (atl = agua + xólotl = "monstruo" o "perro", la misma raíz de Xoloitzcuintle); ya quedan pocos. Se ve uno **tres segundos**, oscuro con pintitas doradas; **no se habla de su color** (queda libre para el Ep. 8).
+- **El ajolote real (integrado aquí).** Dato por Don Chuy: viven en los canales de Xochimilco (en estado silvestre solo ahí), tímidos, se esconden entre las raíces de los ahuejotes; son anfibios (primos de ranas y salamandras); las "plumitas" son branquias y las conservan toda la vida (Fernanda aporta que los renacuajos las pierden al volverse rana); si pierden una patita les sale otra; el nombre viene de *axólotl* (atl = agua + xólotl = "monstruo" o "perro", la misma raíz de Xoloitzcuintle); ya quedan pocos. Se ve uno **tres segundos**, oscuro con pintitas doradas; **no se habla de su color**. El Ep. 8 retoma el gag de que Ajolote le cuenta a todo el mundo que existen.
 - **El billete de cincuenta pesos** (reverso: ajolote, chinampas, ahuejotes, maíz) funciona como "mapa" del episodio y como pista de comparación. La Abuela se lo da "para lo que se ofrezca"; era para la alcancía "desde el principio" ("Soy abuela"). Es el **primer ahorro de Ajolote desde el Ep. 3** (el botón por fin tiene compañía). La alcancía es el cochinito con calcomanía de luchador. Ajolote **sigue debiéndole seis pesos a Fernanda** (Ep. 5).
 - **Momento ambiguo de "poderes" (uno):** Ajolote predice que la isla se detendrá en un árbol concreto y lo hace; Xolo dice "...Espera", y se contesta solo: "Viento más árbol. Es matemáticas."
-- **Núcleo emocional (dos toques):** (1) Fernanda descubre que lo que había subrayado ("Las chinampas flotan") está mal; su miedo de equivocarse delante de la gente. Ajolote le devuelve su propia frase del Ep. 5: "¿Los detectives pueden equivocarse?" / "Las buenas sí." (2) Cuando Don Chuy dice que el ajolote conserva sus plumitas de bebé, Ajolote concluye "nunca está 'muy grande' para nada"; Xolo no hace chiste (eco del miedo de Ajolote del Ep. 4, sin resolverlo explícitamente).
+- **Núcleo emocional (dos toques):** (1) Fernanda descubre que lo que había subrayado ("Las chinampas flotan") está mal; se pone a la defensiva ("Mi libro dice que flotan") y Ajolote la consuela con sus propios errores (el señor del gas "espía", el camión de la basura "perseguidor"; Xolo: "Iba por todas las calles. Es un camión de basura."). Le devuelve su frase del Ep. 5: "¿Los detectives pueden equivocarse?" / "...No sé." / "Las buenas sí." (2) Cuando Don Chuy dice que el ajolote conserva sus plumitas de bebé, Ajolote concluye "nunca está 'muy grande' para nada"; Xolo no hace chiste (eco del miedo de Ajolote del Ep. 4, sin resolverlo explícitamente).
 - **Xolo y el ajolote comparten raíz de nombre** (xólotl). Xolo: "Somos de la misma sílaba." Es el primero en ver al ajolote y se lo dice a Ajolote en voz baja.
 - **Solo Fernanda anota.** Su libreta se queda cerrada ante el ajolote (genuina maravilla, poco frecuente en ella).
 - **Comida de la Abuela:** quesadillas de flor de calabaza (envueltas para el camino).
