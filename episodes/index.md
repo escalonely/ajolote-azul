@@ -4,15 +4,15 @@
 
 ## Episodios Escritos
 
-| # | Título | Lugar | Tema educativo | Tipo de misterio | Personajes | ¿Especial? |
-|---|---|---|---|---|---|---|
-| 1 | [El Aullido en la Tormenta](001-el-aullido-en-la-tormenta.md) | Colonia Doctores (calles del barrio, mercado, vecindad) | Animales locales (Xoloitzcuintle) / Lucha libre | Episodio de origen (sin antagonista) | Narrador, Ajolote Azul, Xolo, Abuela | No |
-| 2 | [El Caso del Tesoro en la Tianguis](002-el-caso-del-tesoro-en-la-tianguis.md) | Tianguis | Mercados / economía local / Los aztecas-mexicas | Malentendido | Narrador, Ajolote Azul, Fernanda, Don Pepe | No |
-| 3 | [Operación Cempasúchil](003-operacion-cempasuchil.md) | Colonia Doctores (vecindad, puesto de Don Pepe, calles del barrio) | Día de Muertos | Misión de ayuda (sin misterio) | Narrador, Ajolote Azul, Xolo, Abuela, Fernanda, Don Pepe, Doña Chelo | No |
-| 4 | [La Máscara Perdida de Arena México](004-la-mascara-perdida-de-arena-mexico.md) | Colonia Doctores (mercado, esquina de Kevin, Arena México / Dr. Lavista) | Lucha libre | Malentendido (falsa sospecha) | Narrador, Ajolote Azul, Xolo, Abuela, Don Pepe, Kevin, Don Beto (nuevo, incidental) | No |
-| 5 | [El Fantasma del Metro Balderas](005-el-fantasma-del-metro-balderas.md) | Metro Balderas (boca de la estación, vestíbulo, andén) / vecindad | El Metro | Explicación natural | Narrador, Ajolote Azul, Xolo, Abuela, Fernanda, Don Ramón (nuevo) | No |
-| 6 | [El Sabor Secreto de la Abuela](006-el-sabor-secreto-de-la-abuela.md) | Vecindad (cocina) | Comida mexicana (epazote, tamales, gelatina) / tradiciones familiares | Misterio cálido, sin antagonista | Narrador, Ajolote Azul, Xolo, Abuela, Don Pepe | No |
-| 7 | [El Misterio de la Chinampa Flotante](007-el-misterio-de-la-chinampa-flotante.md) | Xochimilco (embarcadero, canales, chinampa) / vecindad | Chinampas / ecología + el ajolote real (primera presentación) | Explicación natural | Narrador, Ajolote Azul, Xolo, Abuela, Fernanda, Don Chuy (nuevo) | Sí |
+| # | Título | Lugar | Tema educativo | Tipo de misterio | Personajes | ¿Especial? | Revisado |
+|---|---|---|---|---|---|---|---|
+| 1 | [El Aullido en la Tormenta](001-el-aullido-en-la-tormenta.md) | Colonia Doctores (calles del barrio, mercado, vecindad) | Animales locales (Xoloitzcuintle) / Lucha libre | Episodio de origen (sin antagonista) | Narrador, Ajolote Azul, Xolo, Abuela | No | 100% |
+| 2 | [El Caso del Tesoro en la Tianguis](002-el-caso-del-tesoro-en-la-tianguis.md) | Tianguis | Mercados / economía local / Los aztecas-mexicas | Malentendido | Narrador, Ajolote Azul, Fernanda, Don Pepe | No | 100% |
+| 3 | [Operación Cempasúchil](003-operacion-cempasuchil.md) | Colonia Doctores (vecindad, puesto de Don Pepe, calles del barrio) | Día de Muertos | Misión de ayuda (sin misterio) | Narrador, Ajolote Azul, Xolo, Abuela, Fernanda, Don Pepe, Doña Chelo | No | 100% |
+| 4 | [La Máscara Perdida de Arena México](004-la-mascara-perdida-de-arena-mexico.md) | Colonia Doctores (mercado, esquina de Kevin, Arena México / Dr. Lavista) | Lucha libre | Malentendido (falsa sospecha) | Narrador, Ajolote Azul, Xolo, Abuela, Don Pepe, Kevin, Don Beto (nuevo, incidental) | No | 50% |
+| 5 | [El Fantasma del Metro Balderas](005-el-fantasma-del-metro-balderas.md) | Metro Balderas (boca de la estación, vestíbulo, andén) / vecindad | El Metro | Explicación natural | Narrador, Ajolote Azul, Xolo, Abuela, Fernanda, Don Ramón (nuevo) | No | 100% |
+| 6 | [El Sabor Secreto de la Abuela](006-el-sabor-secreto-de-la-abuela.md) | Vecindad (cocina) | Comida mexicana (epazote, tamales, gelatina) / tradiciones familiares | Misterio cálido, sin antagonista | Narrador, Ajolote Azul, Xolo, Abuela, Don Pepe | No | 100% |
+| 7 | [El Misterio de la Chinampa Flotante](007-el-misterio-de-la-chinampa-flotante.md) | Xochimilco (embarcadero, canales, chinampa) / vecindad | Chinampas / ecología + el ajolote real (primera presentación) | Explicación natural | Narrador, Ajolote Azul, Xolo, Abuela, Fernanda, Don Chuy (nuevo) | Sí | 0% |
 
 ## Episodios Planeados (8-12)
 
